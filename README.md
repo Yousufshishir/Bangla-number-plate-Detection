@@ -96,16 +96,6 @@ Download the APK (`StreetEye.apk`, version 1.5) from GitHub Releases, tag `apps-
 
 ---
 
-## Known Limits
-
-- **Real phone testing:** the phone screenshots are from version 1.4 on one real phone. Version 1.5 was tested on BlueStacks (Android 9); the wider set of phones is not tested yet.
-- **Android 10 and newer:** the 1.5 photo and video save path (MediaStore) is not yet checked on those versions.
-- **Google map:** the map needs a Google Maps key with billing enabled.
-- **Trial lock:** when the server says the phone is blocked or the trial has ended, reading stops until the server allows it again. Records can still be opened and exported.
-- **Accuracy:** plate reading is a research prototype and can make mistakes, especially for moving cars and at night. Check the picture before you use a reading.
-
----
-
 ## Developer
 
 - **Project:** Street Eye, NSU CSE498R research project (Fall 2026), North South University
